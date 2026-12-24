@@ -43,7 +43,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `e2b10a38a2` | ich heiße Claude. und du? | ij JAI-se klod. unt du? | conversation: Me llamo Claude. ¿Y tú? |  |
 | `a3e9e4b4bc` | freut mich! woher kommst du? | froit mij! vo-JER komst du? | conversation: ¡Mucho gusto! ¿De dónde eres? |  |
 | `7f742dc290` | ich komme aus Mexiko. | ij KO-me aus MEK-si-ko. | conversation: Soy de México. |  |
-| `16bdc30e98` | toll! willkommen in Berlin! | tol! vil-KO-men in ber-LIN! | conversation: ¡Qué bien! ¡{>Bienvenido/Bienvenida} a Berlín! |  |
+| `16bdc30e98` | toll! willkommen in Berlin! | tol! vil-KO-men in ber-LIN! | conversation: ¡Qué bien! ¡Bienvenida a Berlín! |  |
 | `a730f65638` | danke! bis später! | DAN-ke! bis SHPE-ta! | conversation: ¡Gracias! ¡Hasta luego! |  |
 
 ## Unidad 2 · Lo básico
@@ -215,20 +215,20 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f30ca770b1` | der Fisch | der fish | el pescado |  |
 | `7f32a1e2ec` | das Gemüse | das gue-MÜ-ze | la verdura |  |
 | `aa0bba62ba` | die Kartoffeln | di kar-TO-feln | las papas |  |
-| `482fddddee` | ich bin Vegetarier | ij bin ve-gue-TA-ri-a | soy {vegetariano/vegetariana} |  |
-| `8d3d2d3508` | Vegetarier |  | example in the note for: soy {vegetariano/vegetariana} |  |
-| `5443ca958d` | Vegetarierin |  | example in the note for: soy {vegetariano/vegetariana} |  |
+| `482fddddee` | ich bin Vegetarier | ij bin ve-gue-TA-ri-a | soy vegetariano |  |
+| `8d3d2d3508` | Vegetarier |  | example in the note for: soy vegetariano |  |
+| `5443ca958d` | Vegetarierin |  | example in the note for: soy vegetariano |  |
 | `84e7867a96` | das schmeckt gut | das shmekt gut | está rico |  |
 | `7b3445aa87` | guten Appetit | GU-ten a-pe-TIT | buen provecho |  |
-| `da3a204e88` | ich bin satt | ij bin zat | estoy {lleno/llena} |  |
+| `da3a204e88` | ich bin satt | ij bin zat | estoy lleno |  |
 | `d07fe9bd50` | hast du Hunger? | jast du JUNG-a? | conversation: ¿Tienes hambre? |  |
 | `d7e688ab67` | ja! und ich habe Durst. | ya! unt ij JA-be durst. | conversation: ¡Sí! Y tengo sed. |  |
 | `527f102264` | hier ist Wasser. es gibt Hähnchen mit Kartoffeln. | jir ist VA-sa. es guipt JEN-jen mit kar-TO-feln. | conversation: Aquí hay agua. Hay pollo con papas. |  |
-| `c3d80bd2df` | oh, ich bin Vegetarier. | o, ij bin ve-gue-TA-ri-a. | conversation: Ay, soy {vegetariano/vegetariana}. |  |
+| `c3d80bd2df` | oh, ich bin Vegetarier. | o, ij bin ve-gue-TA-ri-a. | conversation: Ay, soy vegetariano. |  |
 | `b60651a6c0` | kein Problem. es gibt auch Gemüse und Brot. | kain pro-BLEM. es guipt auj gue-MÜ-ze unt brot. | conversation: No hay problema. También hay verdura y pan. |  |
 | `75ba95c790` | super. guten Appetit! | ZU-pa. GU-ten a-pe-TIT! | conversation: Súper. ¡Buen provecho! |  |
 | `051ec25f40` | schmeckt das? | shmekt das? | conversation: ¿Está rico? |  |
-| `63add3b118` | ja, das schmeckt gut! aber jetzt bin ich satt. | ya, das shmekt gut! A-ba yetst bin ij zat. | conversation: Sí, ¡está rico! Pero ya estoy {lleno/llena}. |  |
+| `63add3b118` | ja, das schmeckt gut! aber jetzt bin ich satt. | ya, das shmekt gut! A-ba yetst bin ij zat. | conversation: Sí, ¡está rico! Pero ya estoy lleno. |  |
 
 ## Unidad 9 · De compras
 
@@ -353,12 +353,12 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a2a70411e8` | ich komme aus Kolumbien |  | example in the note for: soy de México |  |
 | `2b510ea079` | ich komme aus Argentinien |  | example in the note for: soy de México |  |
 | `b682bc08db` | ich komme aus Spanien |  | example in the note for: soy de México |  |
-| `4bb5594754` | ich bin Mexikaner | ij bin mek-si-KA-na | soy {mexicano/mexicana} |  |
-| `4cc6b15c4c` | ich bin Kolumbianer |  | example in the note for: soy {mexicano/mexicana} |  |
-| `e8e1632dd5` | ich bin Argentinier |  | example in the note for: soy {mexicano/mexicana} |  |
-| `25c1c3d195` | ich bin Spanier |  | example in the note for: soy {mexicano/mexicana} |  |
-| `6bb8ea3264` | bist du Deutscher? | bist du DOI-cha? | ¿eres {>alemán/alemana}? (to a man) |  |
-| `af39d905a1` | bist du Deutsche? | bist du DOI-che? | ¿eres {>alemán/alemana}? (to a woman) |  |
+| `4bb5594754` | ich bin Mexikaner | ij bin mek-si-KA-na | soy mexicano |  |
+| `4cc6b15c4c` | ich bin Kolumbianer |  | example in the note for: soy mexicano |  |
+| `e8e1632dd5` | ich bin Argentinier |  | example in the note for: soy mexicano |  |
+| `25c1c3d195` | ich bin Spanier |  | example in the note for: soy mexicano |  |
+| `6bb8ea3264` | bist du Deutscher? | bist du DOI-cha? | ¿eres alemán? (to a man) |  |
+| `af39d905a1` | bist du Deutsche? | bist du DOI-che? | ¿eres alemana? (to a woman) |  |
 | `f0d48490f9` | wo wohnst du? | vo vonst du? | ¿dónde vives? |  |
 | `04770126ae` | ich wohne in Berlin | ij VO-ne in ber-LIN | vivo en Berlín |  |
 | `1855e0b2cd` | was machst du beruflich? | vas majst du be-RUF-lij? | ¿a qué te dedicas? |  |
@@ -367,14 +367,14 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2f211abd34` | Schüler |  | example in the note for: soy estudiante |  |
 | `b3c36f24b6` | bist du Student? | bist du shtu-DENT? | ¿eres estudiante? (to a man) |  |
 | `2d02b516da` | bist du Studentin? | bist du shtu-DEN-tin? | ¿eres estudiante? (to a woman) |  |
-| `bc0f8be307` | ich bin Lehrer | ij bin LE-ra | soy {maestro/maestra} |  |
+| `bc0f8be307` | ich bin Lehrer | ij bin LE-ra | soy maestro |  |
 | `7de949034d` | wie alt bist du? | vi alt bist du? | ¿cuántos años tienes? |  |
 | `b0a4f88776` | ich bin dreißig | ij bin DRAI-sij | tengo treinta años |  |
 | `aa3b3b38d1` | ich lerne Deutsch | ij LER-ne doich | estoy aprendiendo alemán |  |
-| `063fca2821` | nein, ich bin Mexikaner. ich lerne Deutsch. | nain, ij bin mek-si-KA-na. ij LER-ne doich. | conversation: No, soy {mexicano/mexicana}. Estoy aprendiendo alemán. |  |
+| `063fca2821` | nein, ich bin Mexikaner. ich lerne Deutsch. | nain, ij bin mek-si-KA-na. ij LER-ne doich. | conversation: No, soy mexicano. Estoy aprendiendo alemán. |  |
 | `2297cf17e1` | du sprichst gut! was machst du beruflich? | du shprijst gut! vas majst du be-RUF-lij? | conversation: ¡Hablas bien! ¿A qué te dedicas? |  |
-| `254c84caad` | ich bin Lehrer. und du? | ij bin LE-ra. unt du? | conversation: Soy {maestro/maestra}. ¿Y tú? |  |
-| `85ee677b24` | ich bin Student. bist du Lehrerin in Berlin? | ij bin shtu-DENT. bist du LE-re-rin in ber-LIN? | conversation: Soy estudiante. ¿Eres {>maestro/maestra} en Berlín? |  |
+| `254c84caad` | ich bin Lehrer. und du? | ij bin LE-ra. unt du? | conversation: Soy maestro. ¿Y tú? |  |
+| `85ee677b24` | ich bin Student. bist du Lehrerin in Berlin? | ij bin shtu-DENT. bist du LE-re-rin in ber-LIN? | conversation: Soy estudiante. ¿Eres maestra en Berlín? |  |
 | `99fa9b8a53` | ja, in Berlin. | ya, in ber-LIN. | conversation: Sí, en Berlín. |  |
 | `5c6ea8f523` | ich bin zwanzig. | ij bin TSVAN-tsij. | conversation: Tengo veinte años. |  |
 
@@ -396,7 +396,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `10781b30a8` | ich habe zwei Kinder | ij JA-be tsvai KIN-da | tengo dos hijos |  |
 | `a889018d05` | mein Sohn | main zon | mi hijo |  |
 | `6674811169` | meine Tochter | MAI-ne TOJ-ta | mi hija |  |
-| `a55f4f0086` | ich bin verheiratet | ij bin fer-JAI-ra-tet | estoy {casado/casada} |  |
+| `a55f4f0086` | ich bin verheiratet | ij bin fer-JAI-ra-tet | estoy casado |  |
 | `1ae44f3d93` | mein Freund | main froint | mi amigo |  |
 | `e324bff318` | meine Freundin |  | example in the note for: mi amigo |  |
 | `8eab9d3c13` | das ist meine Familie. | das ist MAI-ne fa-MI-li-e. | conversation: Esta es mi familia. |  |
@@ -504,20 +504,20 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Alemán | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `8bfe057b00` | ich bin müde | ij bin MÜ-de | estoy {cansado/cansada} |  |
+| `8bfe057b00` | ich bin müde | ij bin MÜ-de | estoy cansado |  |
 | `86992eebbe` | ich bin glücklich | ij bin GLÜK-lij | estoy feliz |  |
 | `c95b2c78ed` | ich bin traurig | ij bin TRAU-rij | estoy triste |  |
-| `1bfa791b13` | mir ist langweilig | mir ist LANG-vai-lij | estoy {aburrido/aburrida} |  |
-| `d4acd7d374` | ich bin langweilig |  | example in the note for: estoy {aburrido/aburrida} |  |
-| `9610945d67` | ich bin gestresst | ij bin gue-SHTREST | estoy {estresado/estresada} |  |
-| `1a94d9634c` | ich bin nervös | ij bin ner-VÖS | estoy {nervioso/nerviosa} |  |
+| `1bfa791b13` | mir ist langweilig | mir ist LANG-vai-lij | estoy aburrido |  |
+| `d4acd7d374` | ich bin langweilig |  | example in the note for: estoy aburrido |  |
+| `9610945d67` | ich bin gestresst | ij bin gue-SHTREST | estoy estresado |  |
+| `1a94d9634c` | ich bin nervös | ij bin ner-VÖS | estoy nervioso |  |
 | `0c8da65912` | alles okay? | A-les o-KE? | ¿todo bien? |  |
 | `76b40547f4` | alles gut | A-les gut | todo bien |  |
 | `21d3d9489f` | nicht so gut | nijt zo gut | no tan bien |  |
 | `a9f332a60b` | ich freue mich darauf | ij FROI-e mij da-RAUF | tengo muchas ganas (de eso) |  |
 | `ed63b060ae` | ich vermisse dich | ij fer-MIS-e dij | te extraño |  |
 | `d95686cc59` | ich liebe dich | ij LI-be dij | te amo |  |
-| `2e08f1a6ad` | nicht so gut. ich bin müde und gestresst. | nijt zo gut. ij bin MÜ-de unt gue-SHTREST. | conversation: No tan bien. Estoy {cansado/cansada} y {estresado/estresada}. |  |
+| `2e08f1a6ad` | nicht so gut. ich bin müde und gestresst. | nijt zo gut. ij bin MÜ-de unt gue-SHTREST. | conversation: No tan bien. Estoy cansado y estresado. |  |
 | `7e6ad6bbb0` | ich habe viel Arbeit. | ij JA-be fil AR-bait. | conversation: Tengo mucho trabajo. |  |
 | `b8e221f5e3` | das ist schade. gehen wir am Wochenende wandern? | das ist SHA-de. GUE-en vir am VO-jen-en-de VAN-den? | conversation: Qué lástima. ¿Vamos de caminata el fin de semana? |  |
 | `1e3aadf3e0` | gute Idee! ich freue mich darauf. | GU-te i-DE! ij FROI-e mij da-RAUF. | conversation: ¡Buena idea! Tengo muchas ganas. |  |
@@ -526,7 +526,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Alemán | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `5e0d39ccc1` | ich bin krank | ij bin krank | estoy {enfermo/enferma} |  |
+| `5e0d39ccc1` | ich bin krank | ij bin krank | estoy enfermo |  |
 | `76c4e3b636` | ich habe Kopfschmerzen | ij JA-be KOPF-shmer-tsen | me duele la cabeza |  |
 | `4a6cc5c884` | Kopf |  | example in the note for: me duele la cabeza |  |
 | `f39578820b` | Schmerzen |  | example in the note for: me duele la cabeza |  |
@@ -535,7 +535,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d3ef18b515` | ich brauche einen Arzt | ij BRAU-je AI-nen artst | necesito un doctor |  |
 | `4e54bc55f3` | wo ist eine Apotheke? | vo ist AI-ne a-po-TE-ke? | ¿dónde hay una farmacia? |  |
 | `880f34da99` | es tut hier weh | es tut jir ve | me duele aquí |  |
-| `795b090378` | ich bin allergisch gegen Nüsse | ij bin a-LER-guish GUE-guen NÜ-se | soy {alérgico/alérgica} a las nueces |  |
+| `795b090378` | ich bin allergisch gegen Nüsse | ij bin a-LER-guish GUE-guen NÜ-se | soy alérgico a las nueces |  |
 | `0f253d1907` | das Krankenhaus | das KRAN-ken-jaus | el hospital |  |
 | `253d4b1685` | krank |  | example in the note for: el hospital |  |
 | `22b78e2d5e` | Haus |  | example in the note for: el hospital |  |
@@ -545,10 +545,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `efb992c834` | Gesundheit |  | example in the note for: ¡salud! (al que estornuda) |  |
 | `e27a5b2aba` | prost |  | example in the note for: ¡salud! (al que estornuda) |  |
 | `0b13126c80` | guten Tag. was kann ich für Sie tun? | GU-ten tak. vas kan ij für zi tun? | conversation: Buenos días. ¿Qué puedo hacer por usted? |  |
-| `a7c0cdb4c9` | ich bin krank. ich habe Kopfschmerzen. | ij bin krank. ij JA-be KOPF-shmer-tsen. | conversation: Estoy {enfermo/enferma}. Me duele la cabeza. |  |
+| `a7c0cdb4c9` | ich bin krank. ich habe Kopfschmerzen. | ij bin krank. ij JA-be KOPF-shmer-tsen. | conversation: Estoy enfermo. Me duele la cabeza. |  |
 | `22c33e15fd` | haben Sie auch Fieber? | JA-ben zi auj FI-ba? | conversation: ¿También tiene fiebre? |  |
 | `2c2da3377e` | ja, ein bisschen. | ya, ain BIS-jen. | conversation: Sí, un poco. |  |
-| `fd20271327` | hier, das hilft. sind Sie allergisch gegen etwas? | jir, das jilft. zint zi a-LER-guish GUE-guen ET-vas? | conversation: Tenga, esto ayuda. ¿Es {>alérgico/alérgica} a algo? |  |
+| `fd20271327` | hier, das hilft. sind Sie allergisch gegen etwas? | jir, das jilft. zint zi a-LER-guish GUE-guen ET-vas? | conversation: Tenga, esto ayuda. ¿Es alérgica a algo? |  |
 | `bc447a9377` | nein. danke schön. | nain. DAN-ke shön. | conversation: No. Muchas gracias. |  |
 | `a4ddea08ce` | gute Besserung! | GU-te BE-se-rung! | conversation: ¡Que se mejore! |  |
 
@@ -808,8 +808,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b03a434858` | und | unt | y |  |
 | `329ed817c5` | aber | A-ba | pero |  |
 | `4b937dbc61` | oder | O-da | o |  |
-| `b6862e1a5a` | weil ich müde bin | vail ij MÜ-de bin | porque estoy {cansado/cansada} |  |
-| `b132829cc1` | weil |  | example in the note for: porque estoy {cansado/cansada} |  |
+| `b6862e1a5a` | weil ich müde bin | vail ij MÜ-de bin | porque estoy cansado |  |
+| `b132829cc1` | weil |  | example in the note for: porque estoy cansado |  |
 | `496ba707c9` | wenn du Zeit hast | ven du tsait jast | si tienes tiempo |  |
 | `21a710c018` | ich weiß, dass du recht hast | ij vais, das du rejt jast | sé que tienes razón |  |
 | `2cd3eb8290` | dann | dan | entonces, luego |  |
@@ -817,7 +817,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `09706c4188` | also | AL-zo | así que, bueno |  |
 | `2216b5374d` | nur | nur | solo |  |
 | `27763ffc4e` | kommst du heute Abend? | komst du JOI-te A-bent? | conversation: ¿Vienes hoy en la noche? |  |
-| `6d0ff98ece` | nein, weil ich müde bin. | nain, vail ij MÜ-de bin. | conversation: No, porque estoy {cansado/cansada}. |  |
+| `6d0ff98ece` | nein, weil ich müde bin. | nain, vail ij MÜ-de bin. | conversation: No, porque estoy cansado. |  |
 | `36c36e357d` | schade. und morgen? | SHA-de. unt MOR-guen? | conversation: Qué lástima. ¿Y mañana? |  |
 | `8bd2359b7f` | morgen ja, aber nur am Abend. | MOR-guen ya, A-ba nur am A-bent. | conversation: Mañana sí, pero solo en la noche. |  |
 | `4434365caf` | okay. wenn du Zeit hast, schreib mir. | o-KE. ven du tsait jast, shraip mir. | conversation: Está bien. Si tienes tiempo, escríbeme. |  |
